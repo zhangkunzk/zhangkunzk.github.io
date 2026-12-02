@@ -4,7 +4,7 @@ _2025-06-17_：📌 Our Survey about <u>Robustness of Large Language Models</u> 
 
 _2026-12-01_：🎉🎉 one paper on <u>Sequential Recommendation</u> and one paper on <u>Online 3D Reconstruction </u> got accepted by AAAI2027
 
-_2026-11-14_：🎉🎉 one paper on <u>Table Understanding</u> got accepted by KDD2027
+_2026-11-14_：🎉🎉 one paper on <u>Large Data Model</u> got accepted by KDD2027
 
 _2026-06-08_：🎉 Two of my master's students are honored as **Outstanding Graduates in Hefei University of Technology**
 
