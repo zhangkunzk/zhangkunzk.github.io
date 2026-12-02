@@ -2,13 +2,17 @@
 
 _2025-06-17_：📌 Our Survey about <u>Robustness of Large Language Models</u> has been available on Arxiv and [Github Link](https://github.com/zhangkunzk/Awesome-LLM-Robustness-papers).
 
+_2026-12-01_：🎉🎉 one paper on <u>Sequential Recommendation</u> and one paper on <u>Online 3D Reconstruction </u> got accepted by AAAI2027
+
+_2026-11-14_：🎉🎉 one paper on <u>Table Understanding</u> got accepted by KDD2027
+
 _2026-06-08_：🎉 Two of my master's students are honored as **Outstanding Graduates in Hefei University of Technology**
 
-_2026-05-18_：🎉🎉 one paper on <u>relational reasoning in LLM</u> got accepted by KDD2026 and one paper on <u>text watermarking of LLM</u> got accepted by IEEE TCSS2026, and one paper on <u>AI4Science</u> got accepted by IJCAI2026
+_2026-05-18_：🎉 one paper on <u>relational reasoning in LLM</u> got accepted by KDD2026 and one paper on <u>text watermarking of LLM</u> got accepted by IEEE TCSS2026, and one paper on <u>AI4Science</u> got accepted by IJCAI2026
 
-_2026-03-15_：🎉🎉 One paper on <u>Data Attack</u> got accepted by ACM TOIS2026
+_2026-03-15_：🎉 One paper on <u>Data Attack</u> got accepted by ACM TOIS2026
 
-_2026-01-14_：🎉🎉 One paper on <u>Debiased LLM alignment</u> got accepted by WWW2026
+_2026-01-14_：🎉 One paper on <u>Debiased LLM alignment</u> got accepted by WWW2026
 
 <!--
 _2025-10-18_：🏆 Congratulations to our team member for winning the **Best Demo Paper Award** in The 12th International Conference on Behavioural and Social Computing   
